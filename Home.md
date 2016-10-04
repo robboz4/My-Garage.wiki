@@ -8,10 +8,18 @@ Garage
 Monitor via the 
 Internet
 
-# Loggin in
+## Logging in
 
 ![Login screen](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Login.png)
 
-# About
+## About
 
 ![About.html](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/%20About.png)
+
+## Setting
+
+![settings Screen](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Settings.png)
+
+## Main Screen
+
+![Main screen](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/MainScreen.png)
