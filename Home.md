@@ -21,13 +21,18 @@ This describes the implementation called: PiGMi
 
 ## Setting
 
+![settings Screen](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Settings.png)
+
+
 From the screen you can configure the door names. If a door name is left blank it is assumed not to be there. The set up supports a maximum of 3 doors. 
 
 You can configure the relay pins and magnet switch pins for each door. However, they must match the wiring of the Raspberry Pi GPIO pins or you will get inconsistent or erroneous results.
 
 You can configure the open and close time out values. These determine when the system will report a door that has either failed to open or close. From testing it appears 3 seconds is a good value for opening and 15 seconds for closing. These values are based on the simple fact that there is only one magnetic switch to determine if the door is opening or not. The magnet is attached to the door, so in testing 3 seconds was enough to determine the door has moved towards the open position, and 15 seconds for it to close. It does not mean that the door has opened all the way only it has moved enough to open the switch. The closing operation has the same limitations. However, these days doors have extra detection on closing. So if there is an obstruction the door has probably reopened. By refreshing the main screen the actual position will be reflected in the screen. If a door did in fact close when it reported it was obstructed, then perhaps the timeout value needs to be longer, that is it takes longer to close the door than 15 seconds.
 
-![settings Screen](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Settings.png)
+You can also configure the monitor program (PiGMiMon [https://github.com/robboz4/PiGMiMon](PiGMiMon Program)). You will need at least an email account on Google that you can send emails from. Then you can set up an email recipient and/or an SMS number to send alerts to if you arm the monitor. The arm/disarm function is also configured from this page. This is optional set of configurational parameters to be used with PiGMiMon. You will need to see the [https://github.com/robboz4/PiGMiMon](PiGMiMon Readme) page for information on set and potential changes to configure it with your system.
+
+
 
 ## Main Screen
 
