@@ -26,3 +26,11 @@ This describes the implementation called: PiGMi
 ## Main Screen
 
 ![Main screen](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/MainScreen.png)
+
+## Logging
+
+![Log output example](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Logging.png)
+
+## Warnings
+
+![Warnings](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Warnings.png)
