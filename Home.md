@@ -21,6 +21,12 @@ This describes the implementation called: PiGMi
 
 ## Setting
 
+From the screen you can configure the door names. If a door name is left blank it is assumed not to be there. The set up supports a maximum of 3 doors. 
+
+You can configure the relay pins and magnet switch pins for each door. However, they must match the wiring of the Raspberry Pi GPIO pins or you will get inconsistent or erroneous results.
+
+You can configure the open and close time out values. These determine when the system will report a door that has either failed to open or close. From testing it appears 3 seconds is a good value for opening and 15 seconds for closing. These values are based on the simple fact that there is only one magnetic switch to determine if the door is opening or not. The magnet is attached to the door, so in testing 3 seconds was enough to determine the door has moved towards the open position, and 15 seconds for it to close. It does not mean that the door has opened all the way only it has moved enough to open the switch. The closing operation has the same limitations. However, these days doors have extra detection on closing. So if there is an obstruction the door has probably reopened. By refreshing the main screen the actual position will be reflected in the screen. If a door did in fact close when it reported it was obstructed, then perhaps the timeout value needs to be longer, that is it takes longer to close the door than 15 seconds.
+
 ![settings Screen](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Settings.png)
 
 ## Main Screen
@@ -32,5 +38,7 @@ This describes the implementation called: PiGMi
 ![Log output example](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Logging.png)
 
 ## Warnings
+
+If a door fails to open in the configured seconds it will report **"Jammed"**. If the door fails to close in the configured seconds it will report **"Obstructed"**
 
 ![Warnings](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Warnings.png)
