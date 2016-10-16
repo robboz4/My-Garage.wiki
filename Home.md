@@ -54,3 +54,9 @@ This is an example of the data in the logging file.
 If a door fails to open in the configured seconds it will report **"Jammed"**. If the door fails to close in the configured seconds it will report **"Obstructed"**
 
 ![Warnings](https://github.com/robboz4/My-Garage/blob/master/Misc/ScreenShots/Warnings.png)
+
+## Installation Notes:
+
+For added security I moved the Apache listening port to a different port number. Check Apache2 documentation and look at ports.conf.
+
+To make sure that the My-Garage (PiGMi) can write to the log  and configuration files, make the owner and group of the config and logs directory www-data.
