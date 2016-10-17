@@ -59,4 +59,4 @@ If a door fails to open in the configured seconds it will report **"Jammed"**. I
 
 For added security I moved the Apache listening port to a different port number. Check Apache2 documentation and look at ports.conf.
 
-To make sure that the My-Garage (PiGMi) can write to the log  and configuration files, make the owner and group of the config and logs directory www-data.
+To make sure that My-Garage (PiGMi) can write to the log and configuration files, make the owner and group of the config and logs directory www-data.
