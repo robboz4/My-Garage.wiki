@@ -60,3 +60,7 @@ If a door fails to open in the configured seconds it will report **"Jammed"**. I
 For added security I moved the Apache listening port to a different port number. Check Apache2 documentation and look at ports.conf.
 
 To make sure that My-Garage (PiGMi) can write to the log and configuration files, make the owner and group of the config and logs directory www-data.
+
+## Customizing:
+
+The images used can be replaced by over writing the files in the images directory with your own. You will have to use the same names or else change the code for your image names. You will need to make your own versions of jammed and obstructed or just use the existing ones. The files used during opening and closing are animated gifs. These can be easily made by taking several shots of the door in various stages and then using the following web page: [gifmaker](http://gifmaker.me)
