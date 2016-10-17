@@ -12,7 +12,7 @@ This describes the implementation called: PiGMi
 **I**nternet
 
 
-Th following page describes the various screens, installation notes and customizing tips for the PiGMi implementation of My-Garage.
+The following page describes the various screens, installation notes and customizing tips for an implementation of My-Garage. I have used  the PIGMi implementation for screen shots.
 
 ## Logging in
 
