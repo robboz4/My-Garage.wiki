@@ -65,8 +65,11 @@ For added security I moved the Apache listening port to a different port number.
 To make sure that My-Garage (PiGMi) can write to the log and configuration files, make the owner and group of the config and logs directory www-data.
 
 I had a different magnetic switch that I installed. This switch was from radio Shack I think. Anyway it operated in the opposite manner to the Adafruit switch. So all doors reported "Open" when they were closed and visa versa. You will need to change the constants in mgserver.php:
+
      ` // Sensor states`
+
     `const MagnetsTogether = "0";    // Door and wall magnets aligned  `
+
     `const MagnetsApart    = "1";    // Door and wall magnets not aligned  `
 
 Or if you are not happy trying to edit code, then carefully rename the images... the open(ing) images to be close(ing) images and close(ing) to open(ing). 
