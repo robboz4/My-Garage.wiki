@@ -12,6 +12,10 @@ This describes the implementation called: PiGMi
 **I**nternet
 
 
+
+![PiGMi Installed](https://drive.google.com/file/d/0B_-9-A8GS96OeEhHWDFuU0Nzck0/view?usp=sharing)
+
+
 The following page describes the various screens, installation notes and customizing tips for an implementation of My-Garage. I have used  the PIGMi implementation for screen shots.
 
 ## Logging in
