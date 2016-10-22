@@ -13,7 +13,7 @@ This describes the implementation called: PiGMi
 
 
 
-![Shared image  from Google Drive](https://github.com/robboz4/My-Garage/blob/master/images/IMG_2595.JPG)
+![Shared image  from Google Drive](https://github.com/robboz4/My-Garage/blob/master/images/IMG_2591.jpg)
 
 
 The following page describes the various screens, installation notes and customizing tips for an implementation of My-Garage. I have used  the PIGMi implementation for screen shots.
