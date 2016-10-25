@@ -15,11 +15,13 @@ This describes the implementation called: PiGMi
 
 ![Pi Zero](https://github.com/robboz4/My-Garage/blob/master/images/IMG_2591.jpg)
 
-Pi Zero Version
+Pi Zero Version using 1 relay.
 
 
 
 ![Pi 3 Version](https://github.com/robboz4/My-Garage/blob/master/Misc/Hardware/IMG_2595.jpg )
+
+Pi3 Version using 3 relays.
 
 The following page describes the various screens, installation notes and customizing tips for an implementation of My-Garage. I have used  the PIGMi implementation for screen shots.
 
