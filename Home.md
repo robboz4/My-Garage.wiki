@@ -19,7 +19,7 @@ Pi Zero Version
 
 
 
-![Pi 3 Version](https://github.com/robboz4/My-Garage/blob/master/images/IMG_2595.JPG {{Rotate|90}})
+![Pi 3 Version](https://github.com/robboz4/My-Garage/blob/master/images/IMG_2595.JPG )
 
 The following page describes the various screens, installation notes and customizing tips for an implementation of My-Garage. I have used  the PIGMi implementation for screen shots.
 
