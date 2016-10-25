@@ -13,7 +13,7 @@ This describes the implementation called: PiGMi
 
 
 
-![Pi Zero](https://github.com/robboz4/My-Garage/blob/master/images/IMG_2591.jpg)
+![Pi Zero](https://github.com/robboz4/My-Garage/blob/master/Misc/Hardware/IMG_2591.jpg)
 
 Pi Zero Version using 1 relay.
 
